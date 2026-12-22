@@ -16,6 +16,11 @@ updates:
       time: '06:00'
       timezone: Europe/Oslo
     open-pull-requests-limit: 5
+    # typescript-eslint støtter ikke TypeScript 7 ennå. Fjern denne når
+    # peerDependencies i typescript-eslint tillater TS 7.
+    ignore:
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
     groups:
       sikkerhetsoppdateringer:
         applies-to: security-updates
